@@ -57,7 +57,6 @@ Whether you're managing personal tasks or organizing your workflow, TaskFlow aim
 | 🍃 MongoDB             | NoSQL database                                                |
 | 🔑 JWT                 | Token-based authentication                                    |
 | 🔒 BCrypt              | Password hashing                                              |
-| ⚡ Redis                | Caching/session management (only if integration is confirmed) |
 | 🔗 REST API            | Client-server communication                                   |
 | 🧰 Maven               | Dependency management (if used)                               |
 
