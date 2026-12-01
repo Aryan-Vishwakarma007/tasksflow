@@ -208,8 +208,12 @@ Software Engineering Student | Java Backend Developer
 
 ---
 
-[\<p align="center">
-&#x20; ⭐ If you find this project interesting, consider giving it a star!
-&#x20; \<br/>\<br/>
-&#x20; \<b>Built with ☕ Java, 🍃 Spring Boot, and a lot of debugging.\</b>
-\</p>](https://leetcode.com/u/Aryann00_/)
+---
+
+<div align="center">
+
+⭐ If you find this project interesting, consider giving it a star!
+
+**Built with ☕ Java, 🍃 Spring Boot, and a lot of debugging.**
+
+</div>
