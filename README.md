@@ -14,13 +14,13 @@
 
 ![BCrypt](https://img.shields.io/badge/BCrypt-Password_Security-blue?style=for-the-badge)
 
-</p>
+<div align="center">
 
-\<p align="center">
-&#x20; \<b>Organize. Prioritize. Execute. Repeat.\</b>
-&#x20; \<br/>
-&#x20; A backend-focused task management application built with Java and Spring Boot.
-\</p>
+### Organize. Prioritize. Execute. Repeat.
+
+A backend-focused task management application built with Java and Spring Boot.
+
+</div>
 
 ---
 
