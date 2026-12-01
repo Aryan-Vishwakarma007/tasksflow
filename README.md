@@ -2,13 +2,19 @@
 
 # ⚡ TaskFlow — Smart Task Management & Productivity Platform
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Java-17+-orange?style=for-the-badge&logo=openjdk](https://img.shields.io/badge/Java-17+-orange?style=for-the-badge\&logo=openjdk)" />
-&#x20; \<img src="[https://img.shields.io/badge/Spring_Boot-Backend-brightgreen?style=for-the-badge&logo=springboot](https://img.shields.io/badge/Spring_Boot-Backend-brightgreen?style=for-the-badge\&logo=springboot)" />
-&#x20; \<img src="[https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb](https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge\&logo=mongodb)" />
-&#x20; \<img src="[https://img.shields.io/badge/JWT-Authentication-black?style=for-the-badge&logo=jsonwebtokens](https://img.shields.io/badge/JWT-Authentication-black?style=for-the-badge\&logo=jsonwebtokens)" />
-&#x20; \<img src="[https://img.shields.io/badge/BCrypt-Password_Security-blue?style=for-the-badge](https://img.shields.io/badge/BCrypt-Password_Security-blue?style=for-the-badge)" />
-\</p>
+<p align="center">
+
+![Java](https://img.shields.io/badge/Java-17+-orange?style=for-the-badge&logo=openjdk)
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-Backend-brightgreen?style=for-the-badge&logo=springboot)
+
+![MongoDB](https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb)
+
+![JWT](https://img.shields.io/badge/JWT-Authentication-black?style=for-the-badge&logo=jsonwebtokens)
+
+![BCrypt](https://img.shields.io/badge/BCrypt-Password_Security-blue?style=for-the-badge)
+
+</p>
 
 \<p align="center">
 &#x20; \<b>Organize. Prioritize. Execute. Repeat.\</b>
